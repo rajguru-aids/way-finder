@@ -1,0 +1,6 @@
+{
+  "name": "WAYFINDER",
+  "description": "An editorial travel planner for considered journeys, day-by-day itineraries, route maps, and realistic expense planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
